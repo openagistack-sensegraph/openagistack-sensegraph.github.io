@@ -3,7 +3,6 @@
 ### The Query-to-Understanding Engine for Enterprise AI
 *Bridging User Queries to Deep Understanding*
 
-[![Deploy static content to Pages](https://github.com/openagistack-org/openagistack-sensegraph.github.io/actions/workflows/static.yml/badge.svg)](https://github.com/openagistack-org/openagistack-sensegraph.github.io/actions/workflows/static.yml)
 [![Live Site](https://img.shields.io/badge/Live-SenseGraph-06b6d4?style=flat&logo=google-chrome)](https://sensegraph.openagistack.com/)
 
 ---

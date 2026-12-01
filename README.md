@@ -1,9 +1,10 @@
 # Open AGI Stack - SenseGraph
 
 ### The Query-to-Understanding Engine for Enterprise AI
+
 *Bridging User Queries to Deep Understanding*
 
-[![Live Site](https://img.shields.io/badge/Live-SenseGraph-06b6d4?style=flat&logo=google-chrome)](https://sensegraph.openagistack.com/)
+[![Live Site](https://img.shields.io/badge/Live-SenseGraph-06b6d4?style=flat&logo=google-chrome)](https://semantics.openagistack.com/landing)
 
 ---
 
@@ -35,7 +36,7 @@ User query
 ```
 
 | Stage | Name | Character | Description |
-|:-----:|:-----|:----------|:------------|
+| :-----: | :----- | :---------- | :------------ |
 | **1** | **Normalize** | *String Ingestion* | Normalizes Unicode, standardizes case, fixes punctuation artifacts, and extracts linguistic lemmas. |
 | **2** | **Concept Resolution** | *Concepts, Not Strings* | Resolves inputs into persistent, canonical URIs using exact labels, synonyms, fuzzy matching, and vector similarity. |
 | **3** | **Confidence Policy** | *Tri-State Guardrails* | Evaluates certainty: auto-resolves high confidence (>0.85), states assumptions for medium (0.60–0.85), and prompts user disambiguation (<0.60). |
@@ -60,6 +61,7 @@ User query
 ## 🌐 Live Web Experience
 
 This repository hosts the standalone interactive web application for **Open AGI Stack SenseGraph**, including:
+
 - Interactive 6-stage pipeline reactive SVG visualization
 - Deep-dive drilldown views for every stage with detailed service blocks
 - Light / Dark adaptive theme switching with real-time SVG re-rendering
@@ -69,5 +71,6 @@ This repository hosts the standalone interactive web application for **Open AGI 
 ---
 
 ### 👤 Author & Maintainer
+
 Created by **[Dr. Amit Puri](https://go.amitpuri.com/home)** · Open AGI Stack
 *Your Codes Reflect!*
